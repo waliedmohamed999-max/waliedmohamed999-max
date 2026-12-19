@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Waleed Abo-Elezz — building intelligent digital businesses</title>
+<desc id="desc">Dark charcoal and violet visual identity, with a connected systems illustration on the right.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151718"/><stop offset=".65" stop-color="#1c1a29"/><stop offset="1" stop-color="#29213a"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8774fa"/><stop offset="1" stop-color="#b197ff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#8d4af7" stop-opacity=".23"/><stop offset="1" stop-color="#8d4af7" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b197ff" stroke-width=".5" opacity=".12"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="338" rx="19" fill="none" stroke="#43375f" />
+<rect x="680" width="520" height="340" rx="18" fill="url(#grid)"/>
+<circle cx="970" cy="170" r="215" fill="url(#glow)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <g fill="none" stroke="#9877f4" stroke-opacity=".50" stroke-width="1.6">
+  <circle cx="974" cy="168" r="115" stroke-dasharray="3 7"/><circle cx="974" cy="168" r="80"/>
+  <path d="M974 61v49 M974 226v48 M860 168h54 M1035 168h54 M894 88l40 40 M1054 88l-40 40 M894 248l40-40 M1054 248l-40-40"/>
+ </g>
+ <g fill="#1e1a2d" stroke="#9877f4" stroke-width="1.8">
+  <rect x="925" y="119" width="98" height="98" rx="22"/>
+  <rect x="932" y="35" width="84" height="40" rx="12"/>
+  <rect x="932" y="261" width="84" height="40" rx="12"/>
+  <rect x="800" y="148" width="88" height="40" rx="12"/>
+  <rect x="1060" y="148" width="88" height="40" rx="12"/>
+ </g>
+ <g fill="#c9befb" font-size="15" font-weight="700" text-anchor="middle">
+  <text x="974" y="60">AI</text><text x="974" y="286">GROWTH</text><text x="844" y="173">SYSTEMS</text><text x="1104" y="173">TRADE</text>
+ </g>
+ <g fill="#b197ff"><circle cx="894" cy="88" r="5"/><circle cx="1054" cy="88" r="5"/><circle cx="894" cy="248" r="5"/><circle cx="1054" cy="248" r="5"/></g>
+ <g fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M946 161l12 21 16-30 16 30 12-21"/></g>
+ <text x="55" y="66" fill="#b197ff" font-size="16" font-weight="bold" letter-spacing="2.4">TECHNOLOGY · OPERATIONS · GROWTH</text>
+ <text x="52" y="141" fill="#f2f2f7" font-size="58" font-weight="bold" letter-spacing="-1.6">Waleed Abo-Elezz</text>
+ <text x="55" y="194" fill="url(#accent)" font-size="33" font-weight="bold">Building intelligent digital businesses.</text>
+ <text x="56" y="239" fill="#bcb9cb" font-size="20">AI &amp; Automation · SaaS · E-commerce · Digital Transformation</text>
+ <rect x="56" y="273" width="6" height="20" rx="3" fill="#8d4af7"/>
+ <text x="72" y="290" fill="#ddd7ed" font-size="16" font-weight="bold">waleedaboelezz.com</text>
+</g>
+</svg>
