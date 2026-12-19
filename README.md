@@ -32,16 +32,28 @@ I'm Waleed Abo-Elezz, a technology and business leader focused on turning comple
 
 <sub>Figures reflect the operational experience described in my <a href="https://waleedaboelezz.com/">personal portfolio</a>.</sub>
 
-## Featured products & projects
+## Selected live projects
 
-| Product | What it does |
+### Digital products & platforms
+
+| Project | Live website |
 | :--- | :--- |
-| **[NOVA AI](https://dmstech.sa/nova-ai)** | AI-powered growth platform for planning, content, customer engagement and business automation. |
-| **[DMS Tech](https://dmstech.sa/)** | Digital transformation, SaaS development, systems integration and e-commerce solutions for businesses. |
-| **[DMS Chat Bot](https://github.com/waliedmohamed999-max/DMS-Chat-Boot-new)** | WhatsApp customer communication, support automation and campaign workflows. |
-| **[Saudi Heritage Commerce — Souq Al-Zal](https://github.com/waliedmohamed999-max/suqalzl)** | Digital commerce project with a focus on Saudi heritage, product discovery and the shopping experience. |
+| NOVA AI | [dmstech.sa/nova-ai](https://dmstech.sa/nova-ai) |
+| DMS Tech | [dmstech.sa](https://dmstech.sa/) |
+| GIVEU | [giveunow.com](https://giveunow.com/) |
+| LogeX | [logex-ksa.com](https://logex-ksa.com/) |
 
-[Explore more projects and case studies →](https://waleedaboelezz.com/)
+### E-commerce
+
+| Project | Live store |
+| :--- | :--- |
+| Latipha Abdulrahman | [latiphaabdulrahman.com](https://latiphaabdulrahman.com/) |
+| Shalfa | [shalfa.co](https://shalfa.co/) |
+| Souq Al-Zal | [suqalzl.com](https://suqalzl.com/) |
+| Mehmar | [mehmarksa.com](https://mehmarksa.com/) |
+| Khanenh | [khanenh.sa](https://khanenh.sa/) |
+
+[View the complete portfolio of projects →](https://waleedaboelezz.com/#projects)
 
 ## What I build
 
